@@ -1,0 +1,25 @@
+﻿@page "/calculator"
+
+
+Number 1: <input @bind="number1" />
+Number 2: <input @bind="number2" />
+
+<button @onclick="Add">Add</button>
+<button>Sub</button>
+<button>Multiply</button>
+<button>Divide</button>
+
+
+Result: @result
+
+@code{
+
+    int number1;
+    int number2;
+    int result;
+
+    public void Add()
+    {
+        result = number1 + number2;
+    }
+}

@@ -1,0 +1,39 @@
+﻿@page "/products"
+
+@using L3C1MauiProject.Components.Layout
+@using L3C1MauiProject.Components.Shared
+@using L3C1MauiProject.Model
+
+@layout ProductLayout
+
+<h3>Products</h3>
+
+<div class="d-flex gap-2">
+
+    @foreach (var product in products)
+    {
+        <ProductCard Product = "@product" />
+    }
+
+
+</div>
+
+
+@code {
+    List<Product> products = [
+            new Product{
+                ImagePath = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtkzZMTh_n9DE3CznuCnA8wVdQI7IQT9sDng&s",
+                Name = "Apple",
+                Price = 300,
+                Likes = 20
+            },
+
+        new Product{
+                ImagePath = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtkzZMTh_n9DE3CznuCnA8wVdQI7IQT9sDng&s",
+                Name = "Apple",
+                Price = 300,
+                Likes = 20
+            },
+
+        ];
+}

@@ -1,0 +1,34 @@
+﻿@page "/monkey"
+
+@using L3C1MauiProject.Model;
+
+<h3>MonkeyDetails</h3>
+@if (monkeys.Count == 0) { 
+    <p>No monkeys Found !</p>
+}
+else
+{
+    foreach(Monkey monkey in monkeys)
+    {
+        <div>
+            <img src="@monkey.Image" />
+            <p>Name: @monkey.Name</p>
+            <p>Location: @monkey.Location</p>
+        </div>
+    }
+}
+
+
+
+
+@code {
+    List<Monkey> monkeys = [
+
+        new Monkey(){Name = "Baboon", Location = "", Image = ""},
+        new Monkey(){Name = "Baboon", Location = "", Image = ""},
+        new Monkey(){Name = "Baboon", Location = "", Image = ""},
+        new Monkey(){Name = "Baboon", Location = "", Image = ""},
+
+
+        ];
+}

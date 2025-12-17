@@ -1,0 +1,14 @@
+﻿<div class="card" style="width: 18rem;">
+    <img class="card-img-top" src="@Product.ImagePath" alt="Card image cap">
+    <div class="card-body">
+        <h5 class="card-title">@Product.Name</h5>
+        <h6 class="card-title">Price: @Product.Price</h6>
+        <h6 class="card-title">Likes: @Product.Likes</h6>
+    </div>
+</div>
+
+@code{
+
+    [Parameter]
+    public Product Product { get; set; }
+}
